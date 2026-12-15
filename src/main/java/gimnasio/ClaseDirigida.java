@@ -53,7 +53,8 @@ public class ClaseDirigida {
         return inscritos.remove(socio);
     }
     public String resumen() {
-        return nombre + " - aforo " + aforo;
+        return "Clase " + nombre + " con aforo " + aforo;
+
     }
 
 }
